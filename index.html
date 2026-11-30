@@ -127,7 +127,7 @@
                     <h1 class="text-5xl font-black text-slate-900 leading-none">Fotografisk bild</h1>
                     <p class="text-slate-600 text-xl max-w-2xl">Från kamerans grunder till eget bildberättande. Gemensam undervisning för Fotografisk bild 1 och Fotografisk bild, nivå 1 (Gy25).</p>
                     <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5 space-y-3">
-                        <p><strong>Senast färdig: Lektion 12 – Färg och kontrast i komposition.</strong> Lektionsplan, elevpresentation och quiz finns i modulerna. Bildexempel finns för lektion 1–12.</p>
+                        <p><strong>Senast färdig: Lektion 13 – Fotoprov: kamerateknik och komposition.</strong> Lektionsplan, elevpresentation och quiz finns i modulerna. Bildexempel finns för lektion 1–12.</p>
                         <button onclick="openModal(2)" class="bg-amber-700 text-white rounded-xl px-5 py-3 font-bold">Öppna komposition</button>
                         <button onclick="showSection('examples', document.querySelectorAll('.nav-link')[2])" class="bg-slate-800 text-white rounded-xl px-5 py-3 font-bold ml-2">Visa alla bildexempel</button>
                         <p class="text-sm text-slate-600">Uppdaterad 23 november 2026 · Lektion 1–12 är utvecklade. Lektion 12 tränar färgaccenter, färgkontraster och medvetna bakgrundsval genom tre fotouppdrag. Veckor är preliminära tills lov och undervisningsdatum är inlagda.</p>
@@ -418,7 +418,7 @@
                     { title: "Bildbalans & negativt utrymme", theory: "Symmetrisk balans, asymmetrisk balans och negativt utrymme. Undersök hur motivets placering, storlek, kontrast och tomma ytor påverkar bildens uttryck.", practical: "Tre tydliga fotouppdrag: fotografera ett symmetriskt motiv, balansera två olika bildelement asymmetriskt och skapa två versioner med olika mängd negativt utrymme. Lämna fyra egna bilder med kort jämförelse.", plan: "balance" },
                     { title: "Medveten beskärning", theory: "Välj vad som ska vara med redan i sökaren. Jämför översiktsbild, tajt utsnitt och hur ett steg åt sidan kan rensa en störande bakgrund. Undvik att kapa viktiga delar av motivet.", practical: "Tre fotouppdrag: samma motiv i vid och tajt bild, rensa en störande bakgrund och fotografera en detalj med avsikt. Lämna in 5 egna bilder i Uppgifter i Teams." },
                     { title: "Färg & kontrast i komposition", theory: "Hur färg, ljushetskontrast och komplementfärger påverkar var blicken fastnar. Jämför samma motiv med lugn och tydligt kontrasterande bakgrund, och välj färger med avsikt.", practical: "Tre fotouppdrag: en tydlig färgaccent, samma motiv mot två olika bakgrunder och en medveten komplementfärgskontrast. Lämna in fem egna bilder och tre korta svar i Uppgifter i Teams.", plan: "color" },
-                    { title: "Examination Komposition", theory: "Repetition av kompositionsreglerna – och när man medvetet bryter mot dem.", practical: "Praktiskt prov: ta 4 bilder som var och en tydligt visar en specifik kompositionsregel (tredjedelsregeln, ledande linjer, perspektiv, negativt utrymme)." }
+                    { title: "Fotoprov – kamerateknik & komposition", theory: "Sammanfattande individuellt prov på lektion 1–12: kamerans delar, exponering, bländare, slutartid, ISO, skärpedjup, fokus och komposition. Teorifrågor och praktiska bildpar.", practical: "Svara på teorifrågorna och fotografera sex egna provbilder: två skärpedjup, två rörelse och två exponering/komposition. Lämna in bilder, inställningar och korta förklaringar i Uppgifter i Teams.", plan: "exam" }
                 ]
             },
             {
@@ -1471,6 +1471,84 @@
       {prompt:"Måste man alltid använda komplementfärger för att göra en bra bild?",options:[{id:"a",text:"Nej, färgvalet ska passa bildens idé"},{id:"b",text:"Ja, annars är bilden fel"},{id:"c",text:"Ja, men bara med blixt"}],correct:"a",explanation:"Färgkontrast är ett verktyg bland flera. Det viktigaste är vad du vill få fram med bilden."}
     ]};
 
+    // LEKTION 13 – SAMMANFATTANDE FOTOPROV (MODUL 2, LEKTION 7)
+    // Frågorna är öppna och saknar facit på elevsidan. Bedömning sker i Teams.
+    const lessonThirteenSchedule = [
+      ["0–5", "Start och instruktioner", "Läs igenom alla provdelar. Ta fram kamera, minneskort och en plats där du kan arbeta ostört."],
+      ["5–45", "Del A: teorifrågor", "Svara individuellt på frågorna i Teams. Använd dina egna ord, och skicka svaren när du är färdig."],
+      ["45–65", "Del B1: skärpedjup", "Ta två bilder på samma motiv och visa två olika upplevelser av skärpedjup. Håll ungefär samma utsnitt om möjligt."],
+      ["65–85", "Del B2: rörelse", "Ta två bilder av en säker, upprepad rörelse: en där rörelsen fryses och en där rörelseoskärpa syns."],
+      ["85–95", "Paus", "Lägg kameran på en säker plats."],
+      ["95–120", "Del B3: exponering och komposition", "Ta två bilder av samma stilla motiv med olika avsiktlig ljushet. Använd en tydlig kompositionsprincip."],
+      ["120–138", "Bildurval och inställningar", "Välj dina sex egna bilder. Anteckna bländare, slutartid och ISO för varje par med hjälp av bildinformationen."],
+      ["138–148", "Förklara dina val", "Skriv tre korta förklaringar: vad ändrade du, vilken effekt fick det och varför valde du den kompositionen?"],
+      ["148–150", "Inlämning", "Lämna in i Uppgifter i Teams. Kontrollera att du sparat dina bilder innan du formaterar minneskortet i kameran."]
+    ];
+
+    const lessonThirteenTheory = [
+      ["1", "Vilka tre inställningar hör till exponeringstriangeln och vad gör var och en?"],
+      ["2", "Vad betyder ett lågt f-tal, till exempel f/3,5, jämfört med ett högt f-tal som f/16? Beskriv både öppningen och hur ljusinsläppet påverkas."],
+      ["3", "Nämn minst tre saker som påverkar skärpedjupet eller hur suddig bakgrunden upplevs. Förklara kort hur de påverkar bilden."],
+      ["4", "Du ska fotografera ett porträtt och vill ha en suddig bakgrund med skolans 18–55 mm-objektiv. Hur kan du placera personen, bakgrunden och kameran för att få en tydligare effekt?"],
+      ["5", "Vad är skillnaden mellan 1/1000 sekund och 1/15 sekund när du fotograferar något som rör sig?"],
+      ["6", "Vad kan hända när du höjer ISO från 100 till 1600? Beskriv en fördel och en möjlig nackdel."],
+      ["7", "Vad är skillnaden mellan oskärpa på grund av fel fokus, kameraskakning och rörelseoskärpa?"],
+      ["8", "Vad betyder kameralägena P, Av/A, Tv/S och M? När kan du ha nytta av minst två av dem?"],
+      ["9", "Vad innebär tredjedelsregeln och när kan en centrerad komposition fungera bättre?"],
+      ["10", "Förklara vad ledande linjer och negativt utrymme kan göra för en bild."],
+      ["11", "Hur kan bildutsnitt, kameravinkel och bakgrund ändra vad betraktaren uppmärksammar?"],
+      ["12", "Vad är skillnaden mellan färgkontrast och ljushetskontrast? Ge ett exempel på vardera."],
+      ["13", "En bild är för mörk. Ge två olika sätt att göra den ljusare och nämn en möjlig bieffekt av något av dina val."],
+      ["14", "Vad gör du med bilderna och minneskortet efter fotograferingen enligt våra rutiner?"],
+    ];
+
+    const lessonThirteenTaskCards = [
+      ["B1 · Skärpedjup – 2 bilder", "Välj ett stilla motiv med en bakgrund som har detaljer. Fotografera två versioner som tydligt skiljer sig i skärpedjup eller bakgrundsoskärpa. Börja gärna med Av på Canon eller A på Nikon. Testa till exempel största möjliga bländaröppning och f/11 eller f/16; tänk också på avståndet till motivet och bakgrunden. Om effekten blir liten, ändra avstånd och brännvidd och förklara varför. Välj en bild med tydligare bakgrund och en med suddigare bakgrund."],
+      ["B2 · Rörelse – 2 bilder", "Välj en säker upprepad rörelse, till exempel en gående person som samtycker, en boll eller en handrörelse. Använd Tv på Canon eller S på Nikon. Prova en kort tid, till exempel 1/500 s, och en längre, till exempel 1/30 s, anpassat efter ljuset. Ta en bild som fryser rörelsen och en som visar rörelseoskärpa. Arbeta säkert och ta egna bilder."],
+      ["B3 · Exponering och komposition – 2 bilder", "Välj samma stilla motiv i båda bilderna. Skapa en normal exponering och en avsiktligt mörkare eller ljusare exponering. Använd gärna M med fast ISO, samma bländare och ändrad slutartid. Bygg båda bilderna med ett medvetet bildval, exempelvis tredjedelar, centrering, ledande linjer, negativt utrymme eller färgkontrast. Berätta hur ljushet och komposition påverkar uttrycket."]
+    ];
+
+    presentations.m2l7 = {
+      badge: "Lektion 13", label: "Presentation Lektion 13 – Fotoprov",
+      slides: [
+        {title:"Lektion 13 – Fotoprov",content:lessonSlide("Visa vad du kan", "Lektion 13 · 150 minuter", ["Det här provet handlar om kamerateknik och bildkomposition från lektion 1–12.", "Du svarar först på teoretiska frågor och tar sedan sex egna fotografier.", "Det viktiga är att du kan göra medvetna val och förklara resultatet."])},
+        {title:"Så fungerar provet",content:lessonSlide("Två delar – en helhet", "0–45 min", ["Del A: 14 teorifrågor som du besvarar med egna ord i Uppgifter i Teams.", "Del B: tre praktiska uppgifter med två bilder i varje.", "Varje elev visar sina egna fotografier, även om ni turas om med utrustningen.", "Teoridelen görs utan hjälpmedel om inget annat har meddelats."])},
+        {title:"Del A – det här prövas",content:lessonSlide("Teknik och bildspråk", "5–45 min", ["Exponeringstriangeln: bländare, slutartid och ISO.", "Skärpedjup: bländare, avstånd och brännvidd.", "Fokus, rörelse och olika typer av oskärpa.", "Kameralägen, bildutsnitt, balans, linjer, färg och kontrast."])},
+        {title:"B1 – Skärpedjup",content:lessonSlide("Två olika bakgrunder", "45–65 min", ["Fotografera samma stilla motiv två gånger.", "Gör en bild med tydligare bakgrund och en där bakgrunden är suddigare.", "Använd bländare, avstånd till motiv och bakgrund samt brännvidd medvetet.", "Anteckna dina inställningar och förklara vilka förändringar som gjorde störst skillnad."])},
+        {title:"B2 – Rörelse",content:lessonSlide("Frys eller visa fart", "65–85 min", ["Välj en säker rörelse och fotografera den två gånger.", "En bild ska frysa rörelsen, den andra ska visa rörelseoskärpa.", "Testa Tv på Canon eller S på Nikon, och välj slutartid efter rörelsen.", "Beskriv skillnaden och varför bilderna blev olika."])},
+        {title:"B3 – Exponering och komposition",content:lessonSlide("Ljus och bildval", "95–120 min", ["Ta två bilder av samma stilla motiv med olika ljushet.", "Gör en normal exponering och en medvetet mörkare eller ljusare.", "Visa också ett tydligt kompositionsval som tredjedelar, centrering eller linjer.", "Förklara vilken bild du föredrar och varför."])},
+        {title:"Inlämning",content:lessonSlide("Sex fotografier och dina svar", "120–150 min", ["Lämna in dina 14 teorisvar och sex egna fotografier i Uppgifter i Teams.", "Ange bländare, slutartid och ISO för dina bildpar.", "Skriv tre korta reflektioner om skärpedjup, rörelse och exponering/komposition.", "Spara bilderna och formatera sedan minneskortet som vanligt."])},
+      ]
+    };
+
+    function lessonThirteenPlan(){
+      return `<div class="lesson-plan space-y-6 mt-6 border-t pt-5">
+        <section class="bg-amber-50 border border-amber-200 rounded-2xl p-5 space-y-3">
+          <h6 class="font-bold text-xl">Lektion 13 – Fotoprov: kamerateknik & komposition</h6>
+          <p>Du visar dina grundläggande kunskaper från lektion 1–12. Provet består av <strong>14 teorifrågor</strong> och <strong>tre praktiska fotouppgifter med totalt sex bilder</strong>. Alla bilder ska vara dina egna. Både det färdiga resultatet och dina förklaringar är viktiga.</p>
+          <p><strong>Utrustning:</strong> Canon EOS eller Nikon D90 med skolans objektiv. Använd de lägen du har lärt dig. Vissa effekter kräver att du anpassar avstånd eller ljus efter objektivets begränsningar.</p>
+        </section>
+        <div class="overflow-x-auto"><table class="w-full text-left"><thead><tr><th class="p-2">Minuter</th><th class="p-2">Moment</th><th class="p-2">Det här gör du</th></tr></thead><tbody>${lessonThirteenSchedule.map(([time,title,desc])=>`<tr class="border-t"><td class="p-2 whitespace-nowrap">${time}</td><td class="p-2 font-bold">${title}</td><td class="p-2">${desc}</td></tr>`).join('')}</tbody></table></div>
+        <section class="bg-white border rounded-2xl p-5 space-y-4">
+          <h6 class="font-bold text-xl">Del A – Teoretiska frågor</h6>
+          <p>Svara på samtliga frågor med egna ord. Förklara hur det fungerar, inte bara vad ett ord betyder. Dina svar lämnas in i Teams.</p>
+          <ol class="list-decimal pl-6 space-y-3">${lessonThirteenTheory.map(([,question])=>`<li>${question}</li>`).join('')}</ol>
+        </section>
+        <section class="bg-white border rounded-2xl p-5 space-y-4">
+          <h6 class="font-bold text-xl">Del B – Praktiskt fotoprov</h6>
+          ${lessonThirteenTaskCards.map(([title,description])=>`<article class="bg-slate-50 border rounded-xl p-4 space-y-2"><h6 class="font-bold text-lg">${title}</h6><p>${description}</p></article>`).join('')}
+          <p class="text-sm text-slate-600">Inställningarna ovan är exempel, inte fasta krav. Du kan behöva anpassa dem till ljus, motiv och objektiv. Om en avsedd effekt är svår att få fram, lämna in ditt bästa försök och förklara vad du provade.</p>
+        </section>
+        <section class="bg-slate-50 border rounded-2xl p-5 space-y-3">
+          <h6 class="font-bold text-lg">Det här lämnar du in i Uppgifter i Teams</h6>
+          <ul class="list-disc pl-6 space-y-2"><li>14 teorisvar.</li><li>Sex egna fotografier: två skärpedjup, två rörelse, två exponering/komposition.</li><li>Bländare, slutartid och ISO för bildparen (läs i bildinformationen).</li><li>Tre korta förklaringar: vad du ändrade och vilken skillnad det gjorde i varje del.</li></ul>
+          <p>Kontrollera att du har sparat dina bilder. Formatera därefter minneskortet i kameran.</p>
+        </section>
+        <p><strong>Vad provet visar:</strong> hur du använder kamerans inställningar, undersöker tekniska effekter, komponerar bilder och förklarar dina val. Provet är ett underlag bland flera i kursen och bedöms enligt rätt styrdokument för dig.</p>
+        <button onclick="openPresentation('m2l7')" class="bg-slate-900 text-white px-5 py-3 rounded-xl font-bold">Visa elevpresentationen</button>
+      </div>`;
+    }
+
     function openModal(moduleId){const module=courseData.modules.find(m=>m.id===moduleId);if(!module)return;document.getElementById('modalWeeks').innerText=module.weeks;document.getElementById('modalTitle').innerText=module.title;const buttons=document.getElementById('presentationButtons');const available=module.lessons.map((_,i)=>`m${module.id}l${i+1}`).filter(k=>presentations[k]);if(available.length){document.getElementById('presentationBanner').classList.remove('hidden');buttons.innerHTML=available.map(k=>`<button onclick="openPresentation('${k}')" class="bg-amber-600 hover:bg-amber-500 text-white px-5 py-3 rounded-2xl font-bold uppercase tracking-wider text-xs">🖥️ ${presentations[k].badge}</button>`).join('');}else document.getElementById('presentationBanner').classList.add('hidden');document.getElementById('modalLessons').innerHTML=`<div class="mb-8"><h4 class="text-xs font-black text-amber-700 uppercase tracking-widest mb-2">Modulens mål</h4><div class="grid grid-cols-1 md:grid-cols-3 gap-4">${module.goals.map(g=>`<div class="bg-amber-50 p-3 rounded-xl text-xs font-bold text-amber-900 border border-amber-100">${g}</div>`).join('')}</div></div><h4 class="text-xl font-black mb-6 italic">Lektionsplanering</h4>${module.lessons.map((less,i)=>{const key=`m${module.id}l${i+1}`;const planRenderers={
                 m1l3:lessonThreePlan,
                 m1l4:lessonFourPlan,
@@ -1481,7 +1559,8 @@
                 m2l3:lessonNinePlan,
                 m2l4:lessonTenPlan,
                 m2l5:lessonElevenPlan,
-                m2l6:lessonTwelvePlan
+                m2l6:lessonTwelvePlan,
+                m2l7:lessonThirteenPlan
               };
               const plan=planRenderers[key]?planRenderers[key]():'';return `<div class="lesson-node mb-6"><div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm"><div class="flex items-center justify-between gap-3 mb-2 flex-wrap"><h5 class="font-black text-slate-900">Lektion ${module.id===2?i+7:i+1}: ${less.title}</h5>${presentations[key]?`<button onclick="openPresentation('${key}')" class="bg-slate-900 hover:bg-amber-700 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase tracking-widest">🖥️ Presentation</button>`:''}</div><div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm"><div><span class="text-[10px] font-black uppercase text-slate-400 block mb-1">Teori / Genomgång</span>${less.theory}</div><div class="bg-amber-50 p-4 rounded-xl font-medium text-amber-900 border border-amber-100"><span class="text-[10px] font-black uppercase block mb-1">Praktisk Uppgift</span>${less.practical}</div></div>${plan}</div></div>`}).join('')}`;const sim=document.getElementById('simulatorContainer');module.id===1?sim.classList.remove('hidden'):sim.classList.add('hidden');if(module.id===1)setTimeout(updateSimulator,50);document.getElementById('moduleModal').classList.remove('hidden');document.body.style.overflow='hidden';}
     function closeModal(){document.getElementById('moduleModal').classList.add('hidden');document.body.style.overflow='auto';}
